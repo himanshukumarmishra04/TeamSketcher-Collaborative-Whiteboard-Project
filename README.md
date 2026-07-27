@@ -55,7 +55,7 @@ npm run build: Build for production
 npm run start: Start production server
 ```
 
-**Running the Project**
+**Environment Variables**
 - UPSTASH_REDIS_REST_URL="https://integral-grub-171843.upstash.io"
 - UPSTASH_REDIS_REST_TOKEN="gQAAAAAAAp9DAAIgcDJmZWQxZjAzOWRiZmQ0MTE0OGJmMjNjZjc4ZWYxNjhhMw"
 - LIVEBLOCKS_SECRET_KEY=sk_dev_dpVk6jfruOOVPf9s-O31Z3u5DdpajBvw5y0aF4xRrdmWDukcautt0_Pw1C_VgAZ8
