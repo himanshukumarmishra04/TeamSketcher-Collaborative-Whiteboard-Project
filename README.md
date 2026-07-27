@@ -10,7 +10,7 @@ A production-grade collaborative drawing platform with real-time synchronization
 - Development Commands
 
 **Features**
-Real-time Collaboration- Liveblocks CRDT for conflict-free multi-user drawing 
+- Real-time Collaboration- Liveblocks CRDT for conflict-free multi-user drawing 
 Password-Protected Rooms- Create private rooms with secure access
 Live Cursors & Presence- See who's drawing in real-time with user identities
 Drawing Tools- Rectangle, ellipse, line, arrow, and freehand 
